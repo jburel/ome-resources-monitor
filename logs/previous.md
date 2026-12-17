@@ -2,6 +2,7 @@
 
 Find below the list of previous runs
 
+[log_2026_12_17.md](log_2026_12_17.md)  
 [log_2026_12_16.md](log_2026_12_16.md)  
 [log_2026_12_15.md](log_2026_12_15.md)  
 [log_2026_12_14.md](log_2026_12_14.md)  
@@ -31,4 +32,3 @@ Find below the list of previous runs
 [log_2026_11_19.md](log_2026_11_19.md)  
 [log_2026_11_18.md](log_2026_11_18.md)  
 [log_2026_11_17.md](log_2026_11_17.md)  
-[log_2026_11_16.md](log_2026_11_16.md)  
