@@ -1,12 +1,12 @@
 | Owner | Repository | Workflow | Status | Last Run | URL |
 | ----- | ---------- | -------- | ------ | -------- | --- |
-| ome | [omero-cli-transfer](https://github.com/ome/omero-cli-transfer) | OMERO | ![Failure](https://img.shields.io/badge/Failure-red) | 2026-12-30 05:57:23 | [52690706589](https://github.com/ome/omero-cli-transfer/actions/runs/52690706589) |
+| ome | [omero-cli-transfer](https://github.com/ome/omero-cli-transfer) | OMERO | ![Failure](https://img.shields.io/badge/Failure-red) | 2026-12-31 05:58:35 | [52912305825](https://github.com/ome/omero-cli-transfer/actions/runs/52912305825) |
 | ome | [omero-cli-transfer](https://github.com/ome/omero-cli-transfer) | Dependency Graph | ![Success](https://img.shields.io/badge/Success-brightgreen) | 2026-10-15 11:03:50 | [38724667432](https://github.com/ome/omero-cli-transfer/actions/runs/38724667432) |
-| German-BioImaging | [omero-autotag](https://github.com/German-BioImaging/omero-autotag) | PyPI | ![Success](https://img.shields.io/badge/Success-brightgreen) | 2026-12-30 00:06:29 | [52642678353](https://github.com/German-BioImaging/omero-autotag/actions/runs/52642678353) |
+| German-BioImaging | [omero-autotag](https://github.com/German-BioImaging/omero-autotag) | PyPI | ![Success](https://img.shields.io/badge/Success-brightgreen) | 2026-12-31 00:06:12 | [52867511394](https://github.com/German-BioImaging/omero-autotag/actions/runs/52867511394) |
 | German-BioImaging | [omero-tagsearch](https://github.com/German-BioImaging/omero-tagsearch) | PyPI | ![Success](https://img.shields.io/badge/Success-brightgreen) | 2026-12-23 00:26:04 | [51208057314](https://github.com/German-BioImaging/omero-tagsearch/actions/runs/51208057314) |
 | BioVisionCenter | [ngio](https://github.com/BioVisionCenter/ngio) | CI | ![Failure](https://img.shields.io/badge/Failure-red) | 2026-12-27 05:05:01 | [52060468952](https://github.com/BioVisionCenter/ngio/actions/runs/52060468952) |
 | BioNGFF | [ome-zarr.js](https://github.com/BioNGFF/ome-zarr.js) | CI | ![Success](https://img.shields.io/badge/Success-brightgreen) | 2026-10-19 16:27:10 | [39285534131](https://github.com/BioNGFF/ome-zarr.js/actions/runs/39285534131) |
 | BioNGFF | [ome-zarr.js](https://github.com/BioNGFF/ome-zarr.js) | Deploy VitePress site to Pages | ![Success](https://img.shields.io/badge/Success-brightgreen) | 2026-12-19 03:57:03 | [50440462201](https://github.com/BioNGFF/ome-zarr.js/actions/runs/50440462201) |
 
 
-*Last updated: 2026-12-30 09:11:47*
+*Last updated: 2026-12-31 09:11:59*
